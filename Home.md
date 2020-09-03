@@ -7,7 +7,7 @@ Using some of the existing kicad python scripts, I cobbled up a script to genera
 
 
 ***
-* BILL OF MATERIALS
+# **THE BILL OF MATERIALS**
 
 | Part Name | Value | Quantity | References | Details | 
 |:---|:---|:---|:---|:---|
