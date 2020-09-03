@@ -21,14 +21,14 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 | [  ](  ) | 2.2uF | 1 | C13 |  |
 | [  ](  ) | 100nF | 1 | C14 |  |
 | [  ](  ) | LED | 2 | D1, D2 |  |
-| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7, D8, D9, D10, D11<br>D12, D13, D14, D15, D16, D17<br>D18, D19, D20, D21, D22, D23<br>D24, D25, D26, D27 |  |
+| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7, D8<br>D9, D10, D11, D12<br>D13, D14, D15, D16<br>D17, D18, D19, D20<br>D21, D22, D23, D24<br>D25, D26, D27 |  |
 | [  ](  ) | Conn_02x01 BATTERY | 1 | J1 |  |
 | [  ](  ) | I2C_CONNECTOR_OUT | 3 | J2, J3, J5 |  |
 | [  ](  ) | CONN_JOYSTICK | 1 | J4 |  |
 | [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 5 | R1, R2, R7, R9, R10 |  |
 | [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 1 | R3 | Battery Program for 100mA recharge rate. |
 | [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/yageo/RC1206FR-07200RL/311-200FRCT-ND/731622 ) | 200 | 2 | R5, R6 |  |
-| [  ](  ) | R_LED_RING | 24 | R8, R11, R12, R13, R14, R15, R16<br>R17, R18, R19, R20, R21, R22<br>R23, R24, R25, R26, R27, R28<br>R29, R30, R31, R32, R33 |  |
+| [  ](  ) | R_LED_RING | 24 | R8, R11, R12, R13<br>R14, R15, R16, R17<br>R18, R19, R20, R21<br>R22, R23, R24, R25<br>R26, R27, R28, R29<br>R30, R31, R32, R33 |  |
 | [  ](  ) | R_I2C_PULLUP | 2 | R34, R35 |  |
 | [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | R_POT | 1 | RV1 | Adjustable external clock resistor. |
 | [  ](  ) | RESET PUSH | 1 | SW1 |  |
@@ -41,5 +41,3 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 | [ TSX-3225 ]( https://www.digikey.com/product-detail/en/epson/TSX-3225-16-0000MF10U-B3/SER4371DKR-ND/7932509 ) | TSX-3225 | 1 | U8 | 16MHz Crystal |
 | [ MMC5603NJ ]( https://www.digikey.com/product-detail/en/memsic-inc/MMC5603NJ/1267-MMC5603NJCT-ND/10452803 ) | MMC5603NJ | 1 | U9 | Magnometer Sensor  |
 | [ LSM6DS33TR ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LSM6DS33TR/497-15996-1-ND/5452396 ) | LSM6DS33TR | 1 | U10 | 6-axis Gyrometer |
-
-
