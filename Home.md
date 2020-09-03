@@ -20,7 +20,7 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 | [  ](  ) | 2.2uF | 1 | C13 |  |
 | [  ](  ) | 100nF | 1 | C14 |  |
 | [  ](  ) | LED | 2 | D1, D2 |  |
-| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7 <br> D8, D9, D10 <br> D11, D12, D13 <br> D14, D15, D16 <br> D17, D18, D19 <br> D20, D21, D22 <br> D23, D24, D25 <br> D26, D27 |  |
+| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7 D8, D9, D10 D11, D12, D13 D14, D15, D16 D17, D18, D19 D20, D21, D22 D23, D24, D25D26, D27 |  |
 | [  ](  ) | Conn_02x01 BATTERY | 1 | J1 |  |
 | [  ](  ) | I2C_CONNECTOR_OUT | 3 | J2, J3, J5 |  |
 | [  ](  ) | CONN_JOYSTICK | 1 | J4 |  |
