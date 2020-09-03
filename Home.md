@@ -8,7 +8,6 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 
 ***
 # **THE BILL OF MATERIALS**
-
 | Part Name | Value | Quantity | References | Details | 
 |:---|:---|:---|:---|:---|
 | [ part name example ]( some.part.url.com ) | 0.1 uF | 1 | C1 | part details |
@@ -21,14 +20,14 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 | [  ](  ) | 2.2uF | 1 | C13 |  |
 | [  ](  ) | 100nF | 1 | C14 |  |
 | [  ](  ) | LED | 2 | D1, D2 |  |
-| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7<br>D8, D9, D10<br>D11, D12, D13<br>D14, D15, D16<br>D17, D18, D19<br>D20, D21, D22<br>D23, D24, D25<br>D26, D27 |  |
+| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7 <br> D8, D9, D10 <br> D11, D12, D13 <br> D14, D15, D16 <br> D17, D18, D19 <br> D20, D21, D22 <br> D23, D24, D25 <br> D26, D27 |  |
 | [  ](  ) | Conn_02x01 BATTERY | 1 | J1 |  |
 | [  ](  ) | I2C_CONNECTOR_OUT | 3 | J2, J3, J5 |  |
 | [  ](  ) | CONN_JOYSTICK | 1 | J4 |  |
-| [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 5 | R1, R2, R7, R9<br>R10 |  |
+| [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 5 | R1, R2, R7, R9 <br> R10 |  |
 | [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 1 | R3 | Battery Program for 100mA recharge rate. |
 | [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/yageo/RC1206FR-07200RL/311-200FRCT-ND/731622 ) | 200 | 2 | R5, R6 |  |
-| [  ](  ) | R_LED_RING | 24 | R8, R11, R12<br>R13, R14, R15<br>R16, R17, R18<br>R19, R20, R21<br>R22, R23, R24<br>R25, R26, R27<br>R28, R29, R30<br>R31, R32, R33 |  |
+| [  ](  ) | R_LED_RING | 24 | R8, R11, R12 <br> R13, R14, R15 <br> R16, R17, R18 <br> R19, R20, R21 <br> R22, R23, R24 <br> R25, R26, R27 <br> R28, R29, R30 <br> R31, R32, R33 |  |
 | [  ](  ) | R_I2C_PULLUP | 2 | R34, R35 |  |
 | [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | R_POT | 1 | RV1 | Adjustable external clock resistor. |
 | [  ](  ) | RESET PUSH | 1 | SW1 |  |
