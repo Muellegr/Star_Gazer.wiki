@@ -11,7 +11,6 @@ Using Kicad as the BoM generator using custom fields and a python script to gene
 | Resistor - Batt Prog | [RC1206JR-0710KL]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10K | 1x : R6 | 311-10KERCT-ND  | Programs 100mA recharge current |
 | Resistor - LED Bright | [ RC1206FR-07200RL ]( https://www.digikey.com/product-detail/en/yageo/RC1206FR-07200RL/311-200FRCT-ND/731622 ) | 200 | 3x : R4, R5, R6 | 311-200FRCT-ND | 20mA |
 
-
 | Quantity | References | Value | Part Name | Details | 
 |:---|:---|:---|:---|:---|
 | 1 | C1 | 0.1 uF | [ part name example ]( some.part.url.com ) | part details |
@@ -24,13 +23,22 @@ Using Kicad as the BoM generator using custom fields and a python script to gene
 | 1 | C13 | 2.2uF | [  ](  ) |  |
 | 1 | C14 | 100nF | [  ](  ) |  |
 | 2 | D1, D2 | LED | [  ](  ) |  |
-| 24 | D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27 | RING_LED | [  ](  ) |  |
+| 24 | D4, D5, D6, D7, D8 
+ D9, D10, D11, D12, D13 
+ D14, D15, D16, D17, D18 
+ D19, D20, D21, D22, D23 
+ D24, D25, D26, D27 | RING_LED | [  ](  ) |  |
 | 1 | J1 | Conn_02x01 BATTERY | [  ](  ) |  |
 | 3 | J2, J3, J5 | I2C_CONNECTOR_OUT | [  ](  ) |  |
 | 1 | J4 | CONN_JOYSTICK | [  ](  ) |  |
-| 6 | R1, R2, R3, R7, R9, R10 | 10k | [  ](  ) |  |
+| 6 | R1, R2, R3, R7, R9 
+ R10 | 10k | [  ](  ) |  |
 | 2 | R5, R6 | 200 | [  ](  ) |  |
-| 24 | R8, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33 | R_LED_RING | [  ](  ) |  |
+| 24 | R8, R11, R12, R13, R14 
+ R15, R16, R17, R18, R19 
+ R20, R21, R22, R23, R24 
+ R25, R26, R27, R28, R29 
+ R30, R31, R32, R33 | R_LED_RING | [  ](  ) |  |
 | 2 | R34, R35 | R_I2C_PULLUP | [  ](  ) |  |
 | 1 | RV1 | R_POT | [  ](  ) |  |
 | 1 | SW1 | RESET PUSH | [  ](  ) |  |
