@@ -1,43 +1,43 @@
 ## Bill Of Materials
 
-Using Kicad as the BoM generator using custom fields and a python script to generate the below table.
-***
+I discovered that not only can you create custom fields for each referenced part in a schematic, you can also use python to extract this data. 
+Using some of the existing Bill of Material python scripts, I cobbled up a script to generate my own bill of materials in mark down.
+* Hard coded format - I was butting my head against most elegant solutions and just wanted a list maker.
+* Had to mod a kicad-python file to work with custom fields better. 
 
-#### RESISTORS 
+![My Unicorn](/Documentation/Images/Kicad_Custom_Fields.tga).
 
-| Component Type | Component Name | Value | Number Used | Digikey # | Details |
-| :---           | :---           | :---  | :---        | :---   | :---    |
-| Resistor - Pull Up | [RC1206JR-0710KL]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10K | 5x : R1, R2,R7, R9, R10 | 311-10KERCT-ND  | N/A |
-| Resistor - Batt Prog | [RC1206JR-0710KL]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10K | 1x : R6 | 311-10KERCT-ND  | Programs 100mA recharge current |
-| Resistor - LED Bright | [ RC1206FR-07200RL ]( https://www.digikey.com/product-detail/en/yageo/RC1206FR-07200RL/311-200FRCT-ND/731622 ) | 200 | 3x : R4, R5, R6 | 311-200FRCT-ND | 20mA |
-| Quantity | References | Value | Part Name | Details | 
+| Part Name | Value | Quantity | References | Details | 
 |:---|:---|:---|:---|:---|
-| 1 | C1 | 0.1 uF | [ part name example ]( some.part.url.com ) | part details |
-| 2 | C2, C8 | 1uF | [  ](  ) |  |
-| 1 | C3 | 100nF | [  ](  ) |  |
-| 1 | C4 | 4.7uF | [  ](  ) |  |
-| 3 | C5, C6, C7 | 10uF | [  ](  ) |  |
-| 2 | C9, C10 | 1.0uF | [  ](  ) |  |
-| 2 | C11, C12 | 4pF | [  ](  ) |  |
-| 1 | C13 | 2.2uF | [  ](  ) |  |
-| 1 | C14 | 100nF | [  ](  ) |  |
-| 2 | D1, D2 | LED | [  ](  ) |  |
-| 24 | D4, D5, D6, D7, D8<br>D9, D10, D11, D12, D13<br>D14, D15, D16, D17, D18<br>D19, D20, D21, D22, D23<br>D24, D25, D26, D27 | RING_LED | [  ](  ) |  |
-| 1 | J1 | Conn_02x01 BATTERY | [  ](  ) |  |
-| 3 | J2, J3, J5 | I2C_CONNECTOR_OUT | [  ](  ) |  |
-| 1 | J4 | CONN_JOYSTICK | [  ](  ) |  |
-| 6 | R1, R2, R3, R7, R9<br>R10 | 10k | [  ](  ) |  |
-| 2 | R5, R6 | 200 | [  ](  ) |  |
-| 24 | R8, R11, R12, R13, R14<br>R15, R16, R17, R18, R19<br>R20, R21, R22, R23, R24<br>R25, R26, R27, R28, R29<br>R30, R31, R32, R33 | R_LED_RING | [  ](  ) |  |
-| 2 | R34, R35 | R_I2C_PULLUP | [  ](  ) |  |
-| 1 | RV1 | R_POT | [  ](  ) |  |
-| 1 | SW1 | RESET PUSH | [  ](  ) |  |
-| 1 | SW2 | SW_DIP_x01 | [  ](  ) |  |
-| 1 | U1 | STM32F070F6Px | [  ](  ) |  |
-| 1 | U2 | STBC08 | [  ](  ) |  |
-| 3 | U3, U4, U5 | 74HC595D | [  ](  ) |  |
-| 1 | U6 | AP22811BW5 | [  ](  ) |  |
-| 1 | U7 | TLV75528PDBV | [  ](  ) |  |
-| 1 | U8 | TSX-3225 | [  ](  ) |  |
-| 1 | U9 | MMC5603NJ | [  ](  ) |  |
-| 1 | U10 | LSM6DS33TR | [  ](  ) |  |
+| [ part name example ]( some.part.url.com ) | 0.1 uF | 1 | C1 | part details |
+| [  ](  ) | 1uF | 2 | C2, C8 |  |
+| [  ](  ) | 100nF | 1 | C3 |  |
+| [  ](  ) | 4.7uF | 1 | C4 |  |
+| [  ](  ) | 10uF | 3 | C5, C6, C7 |  |
+| [  ](  ) | 1.0uF | 2 | C9, C10 |  |
+| [  ](  ) | 4pF | 2 | C11, C12 |  |
+| [  ](  ) | 2.2uF | 1 | C13 |  |
+| [  ](  ) | 100nF | 1 | C14 |  |
+| [  ](  ) | LED | 2 | D1, D2 |  |
+| [  ](  ) | RING_LED | 24 | D4, D5, D6, D7, D8, D9, D10, D11<br>D12, D13, D14, D15, D16, D17<br>D18, D19, D20, D21, D22, D23<br>D24, D25, D26, D27 |  |
+| [  ](  ) | Conn_02x01 BATTERY | 1 | J1 |  |
+| [  ](  ) | I2C_CONNECTOR_OUT | 3 | J2, J3, J5 |  |
+| [  ](  ) | CONN_JOYSTICK | 1 | J4 |  |
+| [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 5 | R1, R2, R7, R9, R10 |  |
+| [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 10k | 1 | R3 | Battery Program for 100mA recharge rate. |
+| [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/yageo/RC1206FR-07200RL/311-200FRCT-ND/731622 ) | 200 | 2 | R5, R6 |  |
+| [  ](  ) | R_LED_RING | 24 | R8, R11, R12, R13, R14, R15, R16<br>R17, R18, R19, R20, R21, R22<br>R23, R24, R25, R26, R27, R28<br>R29, R30, R31, R32, R33 |  |
+| [  ](  ) | R_I2C_PULLUP | 2 | R34, R35 |  |
+| [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | R_POT | 1 | RV1 | Adjustable external clock resistor. |
+| [  ](  ) | RESET PUSH | 1 | SW1 |  |
+| [  ](  ) | SW_DIP_x01 | 1 | SW2 |  |
+| [ STM32F070F6P6TR ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F070F6P6TR/497-17354-1-ND/8024125 ) | STM32F070F6Px | 1 | U1 | Cortex M0 48MHz |
+| [ STBC08PMR ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STBC08PMR/497-5808-6-ND/1506505 ) | STBC08 | 1 | U2 | Lithium Ion Battery Recharge IC |
+| [ 74HC595D,118 ]( https://www.digikey.com/product-detail/en/nexperia-usa-inc/74HC595D-118/1727-2821-1-ND/763394 ) | 74HC595D | 3 | U3, U4, U5 | Shift Register |
+| [  AP22811BW5-7  ]( https://www.digikey.com/product-detail/en/diodes-incorporated/AP22811BW5-7/AP22811BW5-7DICT-ND/8545787 ) | AP22811BW5 | 1 | U6 | Mosfet, active low (batt protection) |
+| [ TLV75528PDBVR ]( https://www.digikey.com/product-detail/en/texas-instruments/TLV75528PDBVR/296-51798-1-ND/9746161 ) | TLV75528PDBV | 1 | U7 | Linear Regulator, 2.8v 500mA, 230mV~ dropout |
+| [ TSX-3225 ]( https://www.digikey.com/product-detail/en/epson/TSX-3225-16-0000MF10U-B3/SER4371DKR-ND/7932509 ) | TSX-3225 | 1 | U8 | 16MHz Crystal |
+| [ MMC5603NJ ]( https://www.digikey.com/product-detail/en/memsic-inc/MMC5603NJ/1267-MMC5603NJCT-ND/10452803 ) | MMC5603NJ | 1 | U9 | Magnometer Sensor  |
+| [ LSM6DS33TR ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LSM6DS33TR/497-15996-1-ND/5452396 ) | LSM6DS33TR | 1 | U10 | 6-axis Gyrometer |
+
+
