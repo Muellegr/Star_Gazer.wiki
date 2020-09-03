@@ -5,7 +5,7 @@ Using some of the existing Bill of Material python scripts, I cobbled up a scrip
 * Hard coded format - I was butting my head against most elegant solutions and just wanted a list maker.
 * Had to mod a kicad-python file to work with custom fields better. 
 
-![My Unicorn](/Documentation/Images/Kicad_Custom_Fields.tga).
+![My Unicorn](https://github.com/Muellegr/Star_Gazer/blob/master/Documentation/Images/Kicad_Custom_Fields.png).
 
 | Part Name | Value | Quantity | References | Details | 
 |:---|:---|:---|:---|:---|
