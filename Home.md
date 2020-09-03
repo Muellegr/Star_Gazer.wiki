@@ -1,10 +1,10 @@
 
-I discovered that not only can you create custom fields for each referenced part in a schematic, you can also use python to extract this data. 
-Using some of the existing kicad python scripts, I cobbled up a script to generate my own bill of materials in mark down.
-* Hard coded format - I was butting my head against most elegant solutions and just wanted a list maker.
-* Had to mod a kicad-python file to work with custom fields better.
-* Successful - Kicad interface is useful to keep track of part names and links like this.  Updating this list takes 2 clicks and removes threat of missing something. 
+I discovered that not only can you create custom fields for each referenced part in a schematic, you can also use python to extract this data.  I now use Kicad to track what components and URLs go to which referenced part.  This automates what is usually a tedious process.
 
+Using existing Kicad bill of material python scripts, I made one to fit my needs and outputs the table below.
+* Hard coded - I was butting my head against most elegant solutions and just wanted a list maker.
+* Had to mod a kicad-python file to work with custom fields better (It only looked at specific reference fields)
+* Successful - Kicad interface is useful to keep track of part names and part information.
 
 ***
 # **THE BILL OF MATERIALS**
