@@ -6,7 +6,7 @@ Using some of the existing Bill of Material python scripts, I cobbled up a scrip
 * Had to mod a kicad-python file to work with custom fields better. 
 
 ![My Unicorn](https://github.com/Muellegr/Star_Gazer/blob/master/Documentation/Images/Kicad_Custom_Fields.png).
-
+![test fail](https://github.com/Muellegr/Star_Gazer/blob/master/Documentation/Images/Kicad_Custom_Fields2.png).
 | Part Name | Value | Quantity | References | Details | 
 |:---|:---|:---|:---|:---|
 | [ part name example ]( some.part.url.com ) | 0.1 uF | 1 | C1 | part details |
