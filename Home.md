@@ -40,3 +40,4 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 | [ MMC5603NJ ]( https://www.digikey.com/product-detail/en/memsic-inc/MMC5603NJ/1267-MMC5603NJCT-ND/10452803 ) | MMC5603NJ | 1 | U302 | Magnometer Sensor  |
 | [ LSM6DS33TR ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LSM6DS33TR/497-15996-1-ND/5452396 ) | LSM6DS33TR | 1 | U303 | 6-axis Gyrometer |
 | [ 74HC595D,118 ]( https://www.digikey.com/product-detail/en/nexperia-usa-inc/74HC595D-118/1727-2821-1-ND/763394 ) | 74HC595D | 3 | U304, U305, U306 | Shift Register |
+
