@@ -12,6 +12,7 @@ BOM TO DO
 * Rename fields to be better.  Actual values, names, purpose fields.
 * Fix bug with BoM script to look at all parameters.
 * Add additional formatting(bold, italics)
+* Add external parts (screen, gps)
 
 | Part Name | Value | Quantity | References | Details | 
 |:---|:---|:---|:---|:---|
