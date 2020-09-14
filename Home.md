@@ -14,7 +14,7 @@ BOM TO DO
 * Add additional formatting(bold, italics)
 * Add external parts (screen, gps)
 
-| Part Purpose | # | Value | References | Note | 
+| Part Purpose |  #  | Value | References | Notes | 
 |:---|:---|:---|:---|:---|
 | [ Capactitor - Bypass ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/885012107009/732-7619-1-ND/5454246 ) | 2 | 4.7uF | C101, C102 |  |
 | [ Capactitor - Bypass ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/885012107015/732-7625-1-ND/5454252 ) | 6 | 1uF | C201, C202, C203, C204, C302, C310 |  |
@@ -27,8 +27,10 @@ BOM TO DO
 | [ LED - Ring Green ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/156120VS75000/732-5032-1-ND/4490060 ) | 24 | Green | D301, D302, D303, D304, D305, D306, D307, D308, D309, D310, D311, D312, D313, D314, D315, D316, D317, D318, D319, D320, D321, D322, D323, D324 |  |
 | [ USB-B Micro ]( https://www.digikey.com/product-detail/en/amphenol-icc-fci/10103594-0001LF/609-4050-1-ND/2350357 ) | 1 | USB_B_Micro | J201 | Only used for charging |
 | Battery Connector | 1 | JST - 2x1 | J202 |  |
-| Screen Connector | 2 | JST - 4x1 | J301, J302 |  |
-| Joystick Connector | 2 | JST - 5x1 | J303, J304 |  |
+| GPS Connector | 1 | JST - 4x1 | J301 |  |
+| Screen Connector | 1 | JST - 4x1 | J302 |  |
+| SWD Program Connector | 1 | JST - 5x1 | J303 |  |
+| Joystick Connector | 1 | JST - 5x1 | J304 |  |
 | [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 5 | 10kohm | R101, R102, R204, R205, R301 |  |
 | [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 1 | 10kohm | R201 | Battery Program for 100mA recharge rate. |
 | [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 2 | 180ohm | R202, R203 |  |
@@ -46,4 +48,5 @@ BOM TO DO
 | [ Magnometer Sensor  ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LIS3MDLTR/497-13892-1-ND/4309737 ) | 1 | LIS3MDLTR | U302 |  |
 | [ 6-axis Gyrometer ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LSM6DS33TR/497-15996-1-ND/5452396 ) | 1 | LSM6DS33TR | U303 |  |
 | [ Shift Register ]( https://www.digikey.com/product-detail/en/nexperia-usa-inc/74HC595PW-112/1727-6439-ND/1230493 ) | 3 | 74HC595PW,112  | U304, U305, U306 |  |
+
 
