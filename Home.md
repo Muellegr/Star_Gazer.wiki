@@ -9,8 +9,6 @@ Using existing Kicad bill of material python scripts, I made one to fit my needs
 ***
 # **THE BILL OF MATERIALS**
 BOM TO DO 
-* Rename fields to be better.  Actual values, names, purpose fields.
-* Fix bug with BoM script to look at all parameters.
 * Add additional formatting(bold, italics)
 * Add external parts (screen, gps)
 
