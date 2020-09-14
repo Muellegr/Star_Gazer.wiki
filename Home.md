@@ -35,8 +35,7 @@ BOM TO DO
 | [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 1 | 10kohm | R201 | Battery Program for 100mA recharge rate. |
 | [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 2 | 180ohm | R202, R203 |  |
 |  | 2 | R_I2C_PULLUP | R302, R303 |  |
-| [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 23 | 180ohm | R304, R305, R306, R307, R308, R310, R311, R312, R313, R314, R315, R316, R317, R318, R319, R320, R321, R322, R323, R324, R325, R326, R327 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
-| [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 1 | 180ohm | R309 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
+| [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 24 | 180ohm | R304, R305, R306, R307, R308, R309, R310, R311, R312, R313, R314, R315, R316, R317, R318, R319, R320, R321, R322, R323, R324, R325, R326, R327 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
 | [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | 1 | Pot - 10kohm | RV301 | Adjustable external clock resistor. |
 | [ Switch - Power ]( https://www.amazon.com/MTS-101-Position-Miniature-Toggle-Switch/dp/B0799LBFNY/ref=lp_306596011_1_8?s=industrial&ie=UTF8&qid=1599516393&sr=1-8 ) | 1 | JST - 2x1 | SW201 | Power toggle |
 | [ Switch - Reset (internal) ]( https://www.digikey.com/product-detail/en/c-k/PTS636-SM43-SMTR-LFS/CKN12310-1-ND/10071745 ) | 1 | RESET PUSH | SW301 |  |
