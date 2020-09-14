@@ -14,7 +14,7 @@ BOM TO DO
 * Add additional formatting(bold, italics)
 * Add external parts (screen, gps)
 
-| Part Purpose | Quantity | Value | References | Note | 
+| Part Purpose | # | Value | References | Note | 
 |:---|:---|:---|:---|:---|
 | [ Capactitor - Bypass ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/885012107009/732-7619-1-ND/5454246 ) | 2 | 4.7uF | C101, C102 |  |
 | [ Capactitor - Bypass ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/885012107015/732-7625-1-ND/5454252 ) | 6 | 1uF | C201, C202, C203, C204, C302, C310 |  |
