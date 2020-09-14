@@ -25,7 +25,7 @@ BOM TO DO
 | [ LED - Red ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/156120RS75000/732-5030-1-ND/4490054 ) | 1 | Red | D201 | Red when charging error |
 | [ LED - Green ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/156120VS75000/732-5032-1-ND/4490060 ) | 1 | Green | D202 | Green when charging |
 | [ LED - Ring Green ]( https://www.digikey.com/product-detail/en/w%C3%BCrth-elektronik/156120VS75000/732-5032-1-ND/4490060 ) | 24 | Green | D301, D302, D303, D304, D305, D306, D307, D308, D309, D310, D311, D312, D313, D314, D315, D316, D317, D318, D319, D320, D321, D322, D323, D324 |  |
-| [ USB-B Micro ]( https://www.digikey.com/product-detail/en/amphenol-icc-fci/10103594-0001LF/609-4050-1-ND/2350357 ) | 1 | USB B Micro | J201 | Only used for charging |
+| [ USB-B Micro ]( https://www.digikey.com/product-detail/en/amphenol-icc-fci/10103594-0001LF/609-4050-1-ND/2350357 ) | 1 | USB_B_Micro | J201 | Only used for charging |
 | Battery Connector | 1 | JST - 2x1 | J202 |  |
 | Screen Connector | 2 | JST - 4x1 | J301, J302 |  |
 | Joystick Connector | 2 | JST - 5x1 | J303, J304 |  |
@@ -33,9 +33,10 @@ BOM TO DO
 | [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 1 | 10kohm | R201 | Battery Program for 100mA recharge rate. |
 | [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 2 | 180ohm | R202, R203 |  |
 |  | 2 | R_I2C_PULLUP | R302, R303 |  |
-| [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 24 | 180ohm | R304, R305, R306, R307, R308, R309, R310, R311, R312, R313, R314, R315, R316, R317, R318, R319, R320, R321, R322, R323, R324, R325, R326, R327 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
+| [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 23 | 180ohm | R304, R305, R306, R307, R308, R310, R311, R312, R313, R314, R315, R316, R317, R318, R319, R320, R321, R322, R323, R324, R325, R326, R327 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
+| [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 1 | 180ohm | R309 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
 | [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | 1 | Pot - 10kohm | RV301 | Adjustable external clock resistor. |
-| [ Switch - Power ]( https://www.amazon.com/MTS-101-Position-Miniature-Toggle-Switch/dp/B0799LBFNY/ref=lp_306596011_1_8?s=industrial&ie=UTF8&qid=1599516393&sr=1-8 ) | 1 | JST - 2 pin | SW201 | Power Toggle connector |
+| [ Switch - Power ]( https://www.amazon.com/MTS-101-Position-Miniature-Toggle-Switch/dp/B0799LBFNY/ref=lp_306596011_1_8?s=industrial&ie=UTF8&qid=1599516393&sr=1-8 ) | 1 | JST - 2x1 | SW201 | Power toggle |
 | [ Switch - Reset (internal) ]( https://www.digikey.com/product-detail/en/c-k/PTS636-SM43-SMTR-LFS/CKN12310-1-ND/10071745 ) | 1 | RESET PUSH | SW301 |  |
 | [ Cortex M0 Microcontroller ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F070F6P6TR/497-17354-1-ND/8024125 ) | 1 | STM32F070F6P6TR | U101 | Cortex M0 48MHz |
 | [ Lithium Ion Battery Charging IC ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STBC08PMR/497-5808-6-ND/1506505 ) | 1 | STBC08 | U201 |  |
@@ -45,3 +46,4 @@ BOM TO DO
 | [ Magnometer Sensor  ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LIS3MDLTR/497-13892-1-ND/4309737 ) | 1 | LIS3MDLTR | U302 |  |
 | [ 6-axis Gyrometer ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LSM6DS33TR/497-15996-1-ND/5452396 ) | 1 | LSM6DS33TR | U303 |  |
 | [ Shift Register ]( https://www.digikey.com/product-detail/en/nexperia-usa-inc/74HC595PW-112/1727-6439-ND/1230493 ) | 3 | 74HC595PW,112  | U304, U305, U306 |  |
+
