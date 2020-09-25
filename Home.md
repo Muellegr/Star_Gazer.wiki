@@ -36,7 +36,7 @@ I decided to omit the generator for two reasons.
 | [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | 1 | Pot - 10kohm | RV301 | Adjustable external clock resistor. |
 | [ Switch - Power ]( https://www.amazon.com/MTS-101-Position-Miniature-Toggle-Switch/dp/B0799LBFNY/ref=lp_306596011_1_8?s=industrial&ie=UTF8&qid=1599516393&sr=1-8 ) | 1 | JST - 2x1 | SW201 | Power toggle |
 | [ Switch - Reset (internal) ]( https://www.digikey.com/product-detail/en/c-k/PTS636-SM43-SMTR-LFS/CKN12310-1-ND/10071745 ) | 1 | RESET PUSH | SW301 |  |
-| [ Cortex M0+ ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STM32G070KBT6/497-STM32G070KBT6-ND/10326752 ) | 1 | STM32G070KBT6 | U101 | 64Mhz        Flash=128Kb, SRAM=32Kb |
+| [ ARM Cortex M0+ ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STM32G070KBT6/497-STM32G070KBT6-ND/10326752 ) | 1 | STM32G070KBT6 | U101 | 64Mhz        Flash=128Kb, SRAM=32Kb |
 | [ Lithium Ion Battery Charging IC ]( https://www.digikey.com/product-detail/en/stmicroelectronics/STBC08PMR/497-5808-6-ND/1506505 ) | 1 | STBC08 | U201 |  |
 | [ Mosfet, active low ]( https://www.digikey.com/product-detail/en/diodes-incorporated/AP22811BW5-7/AP22811BW5-7DICT-ND/8545787 ) | 1 | AP22811BW5-7 | U202 | Battery protection switch |
 | [ Linear Regulator ]( https://www.digikey.com/product-detail/en/texas-instruments/TLV75528PDBVR/296-51798-1-ND/9746161 ) | 1 | TLV75528PDBVR | U203 | 2.8v 500mA, 230mV~ dropout |
