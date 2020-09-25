@@ -1,16 +1,13 @@
 
-I discovered that not only can you create custom fields for each referenced part in a schematic, you can also use python to extract this data.  I now use Kicad to track what components and URLs go to which referenced part.  This automates what is usually a tedious process.
+I discovered that not only can you create custom fields for each referenced part in a schematic, you can also use python to extract this data.  I now use Kicad to track what components and URLs go to which referenced part and with a single click, generate the table below.
+I could easily rewrite it to export to an Excel or Google Docs file instead.  I'm extremely happy with the results.
+I decided to omit the generator for two reasons.
+* It is super hard coded and nasty.  I ran into problems with more elegant solutions I was trying.
+* Had to edit Kicad python functions.  This means even if I provide the BoM generator, it wouldn't work without the edited Kicad file.
 
-Using existing Kicad bill of material python scripts, I made one to fit my needs and outputs the table below.
-* Hard coded - I was butting my head against most elegant solutions and just wanted a list maker.
-* Had to mod a kicad-python file to work with custom fields better (It only looked at specific reference fields)
-* Successful - Kicad interface is useful to keep track of part names and part information.
 
 ***
 # **THE BILL OF MATERIALS**
-BOM TO DO 
-* Add additional formatting(bold, italics)
-* Add external parts (screen, gps)
 
 | Part Purpose |  #  | Value | References | Notes | 
 |:---|:---|:---|:---|:---|
@@ -32,10 +29,9 @@ BOM TO DO
 | [ Screen Connector ]( https://www.amazon.com/Pieces-Display-Module-SSD1306-3-3V-5V/dp/B08CDN5PSJ/ref=pd_sbs_147_4/145-1111266-3690268?_encoding=UTF8&pd_rd_i=B08CDN5PSJ&pd_rd_r=0e37c7d0-00d4-4c6c-b496-f9da0ffda669&pd_rd_w=mtWFO&pd_rd_wg=RCtoO&pf_rd_p=703f3758-d945-4136-8df6-a43d19d750d1&pf_rd_r=FBPTKKC3JN25YH77MA03&psc=1&refRID=FBPTKKC3JN25YH77MA03 ) | 1 | JST - 4x1 | J302 | I2C |
 | SWD Program Connector | 1 | JST - 5x1 | J303 |  |
 | [ Joystick Connector ]( https://www.amazon.com/ARCELI-Joystick-Controller-Dual-axis-Breakout/dp/B077Z8QN3S ) | 1 | JST - 5x1 | J304 | I2C |
-| [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 5 | 10kohm | R101, R103, R204, R205, R301 |  |
+| [ Resistor - Pull Up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 7 | 10kohm | R101, R103, R204, R205, R301, R302, R303 |  |
 | [ Resistor - LED Status ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 3 | 180ohm | R102, R202, R203 |  |
 | [ Resistor - Prog ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 1 | 10kohm | R201 | Battery Program for 100mA recharge rate. |
-| [ Resistor - Pull up ]( https://www.digikey.com/product-detail/en/yageo/RC1206JR-0710KL/311-10KERCT-ND/732156 ) | 2 | 10kohm | R302, R303 |  |
 | [ Resistor - LED Ring ]( https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RNCP1206FTD180R/RNCP1206FTD180RCT-ND/2240658 ) | 24 | 180ohm | R304, R305, R306, R307, R308, R309, R310, R311, R312, R313, R314, R315, R316, R317, R318, R319, R320, R321, R322, R323, R324, R325, R326, R327 | LED dropout: 2v.  V_REG is 2.8v.   0.8/180 = 4.4mA |
 | [ Resistor - Potentiometer ]( https://www.digikey.com/product-detail/en/tt-electronics-bi/35WR10KLFTR/987-1694-6-ND/6009891 ) | 1 | Pot - 10kohm | RV301 | Adjustable external clock resistor. |
 | [ Switch - Power ]( https://www.amazon.com/MTS-101-Position-Miniature-Toggle-Switch/dp/B0799LBFNY/ref=lp_306596011_1_8?s=industrial&ie=UTF8&qid=1599516393&sr=1-8 ) | 1 | JST - 2x1 | SW201 | Power toggle |
@@ -48,5 +44,4 @@ BOM TO DO
 | [ Magnometer Sensor  ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LIS3MDLTR/497-13892-1-ND/4309737 ) | 1 | LIS3MDLTR | U302 |  |
 | [ 6-axis Gyrometer ]( https://www.digikey.com/product-detail/en/stmicroelectronics/LSM6DS33TR/497-15996-1-ND/5452396 ) | 1 | LSM6DS33TR | U303 |  |
 | [ Shift Register ]( https://www.digikey.com/product-detail/en/nexperia-usa-inc/74HC595PW-112/1727-6439-ND/1230493 ) | 3 | 74HC595PW,112  | U304, U305, U306 |  |
-
 
