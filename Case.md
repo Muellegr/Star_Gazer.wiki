@@ -11,6 +11,9 @@ I goofed up a small, but visual part of the project with supports.  Two of the i
 * Start case design earlier than PCB.
 I knew the rough shape of the device, a rough idea of what I wanted the outer and inner diameter to be.  But I only seriously put work into the case after the PCB was nearly complete.
 
+* Kerf (material removed by laser) was less than expected.  Result : Parts didn't fit.
+Significantly more material hard to be sanded away. It would have been better to have looser fitting parts as tape or epoxy can add thickness with more consistency than sanding yielded.
+
 ![Basic Case Cutout](https://github.com/Muellegr/Star_Gazer/blob/master/Case/Pictures/CaseCutout_SimpleSide.png)
 
 ![Case](https://github.com/Muellegr/Star_Gazer/blob/master/Case/Pictures/IMG_20201006_191352.jpg)
